@@ -1,0 +1,36 @@
+{
+  "name": "cross-border-groupbuy-escrow",
+  "version": "1.0.0",
+  "description": "Trust-minimized conditional escrow smart contract for cross-border community group buys with EIP-4844 L2 fee proof",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:scenarios": "hardhat test test/01_scenarios.test.ts",
+    "test:security": "hardhat test test/02_security.test.ts",
+    "test:o1": "hardhat test test/03_scalability_o1.test.ts",
+    "test:gas": "cross-env REPORT_GAS=true hardhat test",
+    "benchmark": "hardhat run scripts/benchmark-gas.ts",
+    "analyze:fees": "hardhat run scripts/analyze-l2-fees.ts",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy-local.ts --network localhost",
+    "deploy:base-sepolia": "hardhat run scripts/deploy-testnet.ts --network baseSepolia",
+    "deploy:arb-sepolia": "hardhat run scripts/deploy-testnet.ts --network arbitrumSepolia",
+    "deploy:sepolia": "hardhat run scripts/deploy-testnet.ts --network sepolia",
+    "e2e:base-sepolia": "hardhat run scripts/run-testnet-e2e.ts --network baseSepolia",
+    "e2e:arb-sepolia": "hardhat run scripts/run-testnet-e2e.ts --network arbitrumSepolia",
+    "sync:frontend": "ts-node scripts/sync-frontend.ts"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.18",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

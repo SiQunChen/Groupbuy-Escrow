@@ -1,0 +1,49 @@
+{
+  "baseSepolia": {
+    "network": "baseSepolia",
+    "chainId": 84532,
+    "deployedAt": "2026-12-19T16:00:16.418Z",
+    "deployer": "0xa645A05c6d62369a8bf36f08e9efbfb210A416C7",
+    "roles": {
+      "organizer": "0xa645A05c6d62369a8bf36f08e9efbfb210A416C7",
+      "buyer": "0xbF1D9D136368a92290709c9d2c3Bc3AF79da29b6",
+      "arbitrator": "0xF214607A1C03EA455b2266e8d2bb16ab814df305"
+    },
+    "mockUSDC": {
+      "address": "0x9582B62fC60F917dA2004006F4bAA3235ef02B3b",
+      "txHash": "0x7008c8fd8d36151ca16b477681da2c1e70bae945243ef8ca0af800a54be75d5b",
+      "gasUsed": "953793",
+      "l1Fee": "3390",
+      "l1GasUsed": "56548",
+      "explorerUrl": "https://sepolia.basescan.org/address/0x9582B62fC60F917dA2004006F4bAA3235ef02B3b"
+    },
+    "groupBuyEscrow": {
+      "address": "0xd36a15280ee62Ea90E75de1a2Eb1975F1E00C7E0",
+      "txHash": "0x6eae73f9dbea9569f98c60b20815ca2e7e3906c5d8982548039bd9b533cc46e6",
+      "gasUsed": "1954161",
+      "l1Fee": "8145",
+      "l1GasUsed": "80492",
+      "explorerUrl": "https://sepolia.basescan.org/address/0xd36a15280ee62Ea90E75de1a2Eb1975F1E00C7E0"
+    },
+    "e2eCampaignIds": {
+      "happy": 1,
+      "dispute": 2,
+      "failedRefund": 3
+    }
+  },
+  "localhost": {
+    "network": "localhost",
+    "chainId": 31337,
+    "deployedAt": "2026-12-19T17:17:47.700Z",
+    "mockUSDC": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "groupBuyEscrow": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "demoAccounts": {
+      "organizer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "arbitrator": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "buyer1": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "buyer2": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+      "buyer3": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65"
+    },
+    "seedCampaignId": 1
+  }
+}

@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+artifacts/
+cache/
+typechain-types/
+dist/
+frontend/dist/
+
+# Environment secrets
+.env
+frontend/.env
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

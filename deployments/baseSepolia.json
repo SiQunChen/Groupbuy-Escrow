@@ -1,0 +1,32 @@
+{
+  "network": "baseSepolia",
+  "chainId": 84532,
+  "deployedAt": "2026-12-19T16:00:16.418Z",
+  "deployer": "0xa645A05c6d62369a8bf36f08e9efbfb210A416C7",
+  "roles": {
+    "organizer": "0xa645A05c6d62369a8bf36f08e9efbfb210A416C7",
+    "buyer": "0xbF1D9D136368a92290709c9d2c3Bc3AF79da29b6",
+    "arbitrator": "0xF214607A1C03EA455b2266e8d2bb16ab814df305"
+  },
+  "mockUSDC": {
+    "address": "0x9582B62fC60F917dA2004006F4bAA3235ef02B3b",
+    "txHash": "0x7008c8fd8d36151ca16b477681da2c1e70bae945243ef8ca0af800a54be75d5b",
+    "gasUsed": "953793",
+    "l1Fee": "3390",
+    "l1GasUsed": "56548",
+    "explorerUrl": "https://sepolia.basescan.org/address/0x9582B62fC60F917dA2004006F4bAA3235ef02B3b"
+  },
+  "groupBuyEscrow": {
+    "address": "0xd36a15280ee62Ea90E75de1a2Eb1975F1E00C7E0",
+    "txHash": "0x6eae73f9dbea9569f98c60b20815ca2e7e3906c5d8982548039bd9b533cc46e6",
+    "gasUsed": "1954161",
+    "l1Fee": "8145",
+    "l1GasUsed": "80492",
+    "explorerUrl": "https://sepolia.basescan.org/address/0xd36a15280ee62Ea90E75de1a2Eb1975F1E00C7E0"
+  },
+  "e2eCampaignIds": {
+    "happy": 1,
+    "dispute": 2,
+    "failedRefund": 3
+  }
+}
